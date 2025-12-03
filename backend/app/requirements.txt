@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+langchain
+langgraph==1.0.4
+pydantic
+xxhash
